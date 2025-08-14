@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height:100%
+}
+body{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#eee;
+   
+}
+.container{
+    width:2000px;
+    height:2000px;
+    background:white;
+    border:2px solid orangered;
+    box-shadow: 0 0 10px rgba(223, 95, 10, 0.4);
+    border-radius:20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.options  {
+   
+     display: grid;
+     grid-template-columns: repeat(2,1fr);
+     gap:30px;
+     margin: 50px auto;
+     max-width:500px
+}
+
+
+
+
+#options button{
+    padding:30px;
+    width:350px;
+    border-radius:10px;
+    font-size:48px;
+    border:2px solid green;
+    background: transparent;
+    border-radius: 5px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+
+.optons button:hover{
+    background: #333;
+    color:white
+}
+
+h2{
+    font-size: 54px;
+    color: green}
